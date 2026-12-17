@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: "🔒 Signaler une faille de sécurité / Report a vulnerability"
+    url: https://github.com/jeedom/.github/security/advisories/new
+    about: Envoyez un signalement privé à l’équipe Jeedom / Send a private report to the Jeedom team
   - name: Forum Jeedom (support communautaire) / Jeedom Forum (community support)
     url: https://community.jeedom.com/
     about: Pour toute demande générale, merci d’utiliser le forum / For any general request, please use the forum
