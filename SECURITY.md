@@ -12,7 +12,7 @@ Jeedom centralise les signalements dans le dépôt `jeedom/.github`, quel que so
 
 Ne publiez aucun détail dans une issue, une pull request ou sur le forum Jeedom.
 
-Si vous n’avez pas de compte GitHub ou si le formulaire est inaccessible, écrivez à [contact@jeedom.com](mailto:contact@jeedom.com) avec l’objet **[Sécurité] Demande de contact**. Indiquez uniquement le produit concerné et demandez un canal confidentiel avant de transmettre les détails techniques.
+Si vous n’avez pas de compte GitHub ou si le formulaire est inaccessible, écrivez à [security@jeedom.com](mailto:security@jeedom.com) avec l’objet **[Sécurité] Demande de contact**. Indiquez uniquement le produit concerné et demandez un canal confidentiel avant de transmettre les détails techniques.
 
 ## Informations utiles dans le rapport privé
 
@@ -43,7 +43,7 @@ Jeedom uses the `jeedom/.github` repository to collect reports for all its produ
 
 Please keep vulnerability details out of public issues, pull requests and the Jeedom forum.
 
-If you do not have a GitHub account or cannot access the form, email [contact@jeedom.com](mailto:contact@jeedom.com) with the subject **[Security] Contact request**. Name only the affected product and ask for a confidential channel before sharing technical details.
+If you do not have a GitHub account or cannot access the form, email [security@jeedom.com](mailto:security@jeedom.com) with the subject **[Security] Contact request**. Name only the affected product and ask for a confidential channel before sharing technical details.
 
 ## What to include in your private report
 
